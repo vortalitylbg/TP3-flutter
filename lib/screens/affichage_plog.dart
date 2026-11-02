@@ -1,6 +1,7 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_tp2/screens/main_app/accueil_app.dart';
 import 'package:flutter_tp2/screens/main_app/settings_app.dart';
+
 import 'package:flutter_tp2/widgets/appbar.dart';
 import 'package:flutter_tp2/widgets/bottom_bar.dart' as app_navigation;
 
