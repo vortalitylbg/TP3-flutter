@@ -1,6 +1,22 @@
 import 'package:flutter_tp2/models/usr.dart';
 
 class Rdv {
+  final String idreservation;
+  final DateTime? datedebut;
+  final DateTime? heuredebut;
+  final dynamic validationpresence;
+  final String? prestation;
+  final Usr? utilisateur;
+
+  const Rdv({
+    required this.idreservation,
+    this.datedebut,
+    this.heuredebut,
+    this.validationpresence,
+    this.prestation,
+    this.utilisateur,
+  });
+
   factory Rdv.fromJson(Map<String, dynamic> json) {
     DateTime? parseDateFr(dynamic value) {
       if (value == null) return null;
@@ -44,5 +60,4 @@ class Rdv {
           : null,
     );
   }
-
 }

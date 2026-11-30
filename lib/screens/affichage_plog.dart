@@ -1,5 +1,6 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_tp2/screens/main_app/accueil_app.dart';
+import 'package:flutter_tp2/screens/main_app/rdv_app.dart';
 import 'package:flutter_tp2/screens/main_app/settings_app.dart';
 
 import 'package:flutter_tp2/widgets/appbar.dart';
@@ -18,16 +19,7 @@ class _PageLogPState extends State<PageLogP> {
   Widget _buildCurrentPage() {
     return switch (currentPageIndex) {
       0 => const AccueilApp(),
-      1 => const Center(
-        child: Column(
-          mainAxisSize: MainAxisSize.min,
-          children: [
-            Icon(Icons.calendar_today_outlined, size: 48),
-            SizedBox(height: 12),
-            Text('Rendez-vous'),
-          ],
-        ),
-      ),
+      1 => const RdvApp(),
       2 => const SettingsApp(),
       _ => const Center(child: Text('Page introuvable')),
     };
