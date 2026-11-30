@@ -19,15 +19,15 @@ class _PageLogPState extends State<PageLogP> {
     return switch (currentPageIndex) {
       0 => const AccueilApp(),
       1 => const Center(
-          child: Column(
-            mainAxisSize: MainAxisSize.min,
-            children: [
-              Icon(Icons.calendar_today_outlined, size: 48),
-              SizedBox(height: 12),
-              Text('Rendez-vous'),
-            ],
-          ),
+        child: Column(
+          mainAxisSize: MainAxisSize.min,
+          children: [
+            Icon(Icons.calendar_today_outlined, size: 48),
+            SizedBox(height: 12),
+            Text('Rendez-vous'),
+          ],
         ),
+      ),
       2 => const SettingsApp(),
       _ => const Center(child: Text('Page introuvable')),
     };
@@ -45,10 +45,8 @@ class _PageLogPState extends State<PageLogP> {
   @override
   Widget build(BuildContext context) {
     return Scaffold(
-      appBar: AppBar_Principal(title: "Gestion des rendez-vous"),
-      body: SafeArea(
-        child: _buildCurrentPage(),
-      ),
+      appBar: AppBarPrincipal(title: "Gestion des rendez-vous"),
+      body: SafeArea(child: _buildCurrentPage()),
       bottomNavigationBar: _buildBottomNavigationBar(),
     );
   }

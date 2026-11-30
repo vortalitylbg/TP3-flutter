@@ -1,8 +1,12 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_tp2/screens/affichage_plog.dart';
-import 'package:flutter_tp2/utils/themeController.dart';
+import 'package:flutter_tp2/screens/main_app/login_app.dart';
+import 'package:flutter_tp2/services/config.dart';
+import 'package:flutter_tp2/utils/theme_controller.dart';
 
-void main() {
+Future<void> main() async {
+  WidgetsFlutterBinding.ensureInitialized();
+  await AppConfig.load();
   runApp(const MyApp());
 }
 
@@ -49,6 +53,7 @@ class MyApp extends StatelessWidget {
             ),
           ),
           home: const PageLogP(),
+          routes: {'/login_app': (context) => const LoginApp()},
         );
       },
     );
